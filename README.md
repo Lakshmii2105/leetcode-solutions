@@ -143,6 +143,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0389-find-the-difference](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |

@@ -145,6 +145,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -170,6 +171,7 @@
 | [0202-happy-number](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0202-happy-number/) | Easy |
 | [0389-find-the-difference](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2670-find-the-distinct-difference-array](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/2670-find-the-distinct-difference-array/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/Lakshmii2105/leetcode-solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
